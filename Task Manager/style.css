@@ -1,0 +1,213 @@
+:root {
+  /* App Background */
+  --bg-app: #0e1b29;        /* Slate blue-gray */
+  --bg-card: #F9FAFB;       /* Off-white cards */
+
+  /* Primary Action */
+  --primary: rgb(170, 124, 6) ;       
+  --primary-hover:rgb(100, 73, 4) ;
+
+  /* States */
+  --success: #22C55E;       
+  --danger: #EF4444;        
+
+  /* Neutrals */
+  --neutral: #9CA3AF;       
+  --border: #CBD5E1;        
+
+  /* Text */
+  --text-main: #111827;     
+  --text-muted: #475569;    
+
+  /* UI */
+  --radius: 15px;
+  --shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body */
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: var(--bg-app);
+  color: var(--neutral);
+}
+
+/* App Container */
+.app-container {
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 0 16px 40px;
+}
+/* App Title */
+h1 {
+  text-align: left;
+  color: #E5E7EB;
+  margin: 20px;
+}
+
+/* Cards (Add Task & Filters) */
+.card {
+  background: var(--bg-card);
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 15px;
+  width: 600px;
+}
+
+.card h2 {
+  color: rgb(170, 124, 6) ;
+  margin-bottom: 16px;
+}
+
+/* Labels */
+label {
+  display: block;
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+/* Inputs */
+input,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  font-size: 14px;
+  color: var(--text-main);
+  background: #FFFFFF;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Primary Button */
+button.primary {
+  background: var(--primary);
+  color: #FFFFFF;
+  width: 100%;
+}
+
+button.primary:hover {
+  background: var(--primary-hover);
+}
+
+/* Secondary Buttons (Filters) */
+button.secondary {
+  background: #F1F5F9;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  flex: 1;
+}
+
+/* Filters Card */
+.filters-card {
+  display: flex;
+  gap: 10px;
+}
+
+.filters-card button.active {
+  background: var(--primary);
+  color: #FFFFFF;
+  border: none;
+}
+
+/* Tasks Section */
+.tasks-section {
+  margin-top: 10px;
+}
+
+/* Task Card */
+.task-card {
+  background: var(--bg-card);
+  padding: 16px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-bottom: 15px;
+  width: 600px;
+}
+
+/* Task Header */
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Task Title */
+.task-card h3 {
+  font-size: 16px;
+  color: var(--text-main);
+}
+
+/* Task Description */
+.task-card p {
+  margin: 8px 0;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* Due Date */
+.task-card small {
+  color: var(--neutral);
+}
+
+.status {
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.status.pending {
+  background: #FEF3C7;
+  color: #92400E;
+}
+
+.status.completed {
+  background: #DCFCE7;
+  color: #166534;
+}
+
+.task-card.completed {
+  opacity: 0.75;
+}
+.toggle-btn {
+  background: var(--success);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.task-card.completed .toggle-btn {
+  background: var(--neutral);
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1 class="app-title">Task Manager</h1>
+
+  <div class="app-container">
+
+    <!-- Add Task Card -->
+    <div class="card">
+      <h2>Add New Task</h2>
+
+      <form id="taskForm">
+        <label for="title">Task Title</label>
+        <input type="text" id="title" placeholder="Enter task title" required>
+
+        <label for="description">Description</label>
+        <textarea id="description" placeholder="Enter task description" required></textarea>
+
+        <label for="dueDate">Due Date</label>
+        <input type="date" id="dueDate" required>
+
+  <button type="submit" class="primary">Add Task</button>
+      </form>
+    </div>
+
+    <!-- Filters -->
+    <div class="card filters-card">
+      <button type="button" class="secondary active">All</button>
+      <button type="button" class="secondary">Completed</button>
+      <button type="button" class="secondary">Pending</button>
+    </div>
+
+    <!-- Tasks -->
+    <div class="tasks-section"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
